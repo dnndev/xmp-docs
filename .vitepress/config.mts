@@ -105,6 +105,7 @@ export default defineConfig({
           { text: 'Database Tools', link: '/database-tools' },
           { text: 'Snippets', link: '/snippets' },
           { text: 'Version History', link: '/version-history' },
+          { text: 'Translating the Control Panel', link: '/control-panel-localization' },
         ]
       },
       {

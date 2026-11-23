@@ -13,6 +13,10 @@ keywords:
 
 XMod Pro provides a number of unique ways to localize not only the static text in your forms and views, but also your content.
 
+::: tip Translating XMod Pro's own screens
+This page covers the forms and views you build. To translate the Control Panel and the module settings pages themselves, see [Translating the Control Panel](./control-panel-localization.md).
+:::
+
 ## Getting the Current Locale ID
 
 (New to version 2.1) To render the locale ID of the currently selected culture out to your form or view, use the `[[Request:Locale]]` token. If the user has selected Spanish from Mexico, the token will render `es-MX`; For English in Great Britain, it will be `en-GB`; for French spoken in France, it will be `fr-FR`.
